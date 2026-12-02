@@ -18,6 +18,9 @@ project:
     # canonical tree at file.marinesensitivity.org/stac)
     - stac/catalog.json
     - stac/index.html
+    # the stac-sdm v1.0.0 schema at the address every v1.0.0 Item cites: the extension repo moved to
+    # oceanmetrics/stac-sdm, so marinesensitivity.github.io/stac-sdm/ redirects here and must resolve
+    - stac-sdm/v1.0.0/schema.json
 
 website:
   title: "MarineSensitivity.org"
